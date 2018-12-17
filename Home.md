@@ -31,11 +31,11 @@ If you find something bad (like a bug, error, or any issue), please report it he
 
 Or even better: Fork the Repository, fix it and submit a [pull request](https://github.com/jhochwald/PowerShell-collection/pulls), so others can participate to!
 
-See the [Contribution Guide](CONTRIBUTING) for more details!
+See the [Contribution Guide](Contribution-Guide) for more details!
 
 ### Contribution
 
-More then welcoem! Please see the [Contribution Guide](CONTRIBUTING) for more details!
+More then welcoem! Please see the [Contribution Guide](Contribution-Guide) for more details!
 
 ### Default License
 
