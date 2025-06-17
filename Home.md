@@ -43,7 +43,7 @@ In my opinion: All the stuff here should be free, and the license should be as f
 
 **BSD 3-Clause License**
 
-Copyright (c) 2018, enabling Technology <[http://enatec.io](http://enatec.io)>
+Copyright (c) 2025, enabling Technology <[http://enatec.io](http://enatec.io)>
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
